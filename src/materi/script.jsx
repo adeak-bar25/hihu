@@ -39,7 +39,9 @@ const espresso = {
     jenis: "Espresso",
     harga: 15000
 };
-    
+
+espresso.jenis; //Mengakses properti jenis dari object espresso
+espresso.harga; //Mengakses properti harga dari object espresso
 
 const kopi = [
     {
@@ -51,3 +53,9 @@ const kopi = [
         harga: 20000
     }
 ]
+
+
+//-------------------------------------------------------//
+
+//Destructuring
+const { jenis, harga } = espresso //Destructuring object espresso menjadi variabel jenis dan harga
