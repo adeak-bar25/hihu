@@ -1,3 +1,5 @@
+import { Button } from "./Button";
+
 export function Navbar() {
   return (
     <nav className="flex flex-col items-start justify-between gap-4 bg-amber-950 px-6 py-5 text-amber-50 md:flex-row md:items-center lg:px-[6vw]">
@@ -16,12 +18,7 @@ export function Navbar() {
         >
           Produk
         </a>
-        <button
-          className="rounded-full bg-amber-400 px-5 py-2 font-semibold text-amber-950 transition-colors hover:bg-amber-500"
-          type="button"
-        >
-          Masuk
-        </button>
+       <Button text={"Masuk"}/>
       </div>
     </nav>
   )

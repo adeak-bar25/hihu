@@ -1,9 +1,11 @@
-export function ProductCard({ kopi, onOrder }) {
+import { Button } from "./Button";
+
+export function ProductCard({ kopi }) {
   return (
-    <article className="overflow-hidden rounded-2xl border border-amber-100 bg-white shadow-md transition hover:-translate-y-1 hover:border-amber-600">
+    <div className="overflow-hidden rounded-2xl border border-amber-100 bg-white shadow-md transition hover:-translate-y-1 hover:border-amber-600">
       <img
         className="h-60 w-full object-cover"
-        src={kopi.image}
+        src={kopi.gambar}
         alt={kopi.nama}
       />
       <div className="flex flex-col gap-4 p-6">
@@ -15,16 +17,11 @@ export function ProductCard({ kopi, onOrder }) {
         </div>
         <p className="leading-relaxed text-amber-900">{kopi.deskripsi}</p>
         <p className="font-bold text-amber-950">
-          Rp {new Intl.NumberFormat('id-ID').format(kopi.harga)}
+          Rp {kopi.harga.toLocaleString('id-ID')}
         </p>
-        <button
-          className="rounded-full bg-amber-400 px-5 py-3 font-bold text-amber-950 transition-colors hover:bg-amber-500"
-          type="button"
-          onClick={() => onOrder(kopi)}
-        >
-          Pesan
-        </button>
+        <Button text={"Pesan"}/>
       </div>
-    </article>
+    </div>
   )
 }
+

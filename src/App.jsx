@@ -10,14 +10,14 @@ import { Navbar } from "./components/Navbar.jsx";
 function App() {
   const [totalPesanan, setTotalPesanan] = useState(0);
 
-  function pesanKopi(kopi) {
-    if (!kopi.tersedia) {
-      alert(`Maaf, ${kopi.nama} saat ini tidak tersedia.`);
-      return;
-    }
+  // function pesanKopi(kopi) {
+  //   if (!kopi.tersedia) {
+  //     alert(`Maaf, ${kopi.nama} saat ini tidak tersedia.`);
+  //     return;
+  //   }
 
-    setTotalPesanan((total) => total + 1);
-  }
+  //   setTotalPesanan((total) => total + 1);
+  // }
 
   return (
     <div className="min-h-screen bg-amber-50 text-amber-950">
@@ -26,7 +26,7 @@ function App() {
       <main>
         <HeroSection />
         <AboutSection />
-        <ProductsSection onOrder={pesanKopi} products={menuKopi} />
+        <ProductsSection/>
       </main>
 
       <Footer />

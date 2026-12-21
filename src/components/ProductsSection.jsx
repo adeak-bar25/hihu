@@ -1,6 +1,7 @@
+import { menuKopi } from "../data/kopi";
 import { ProductCard } from "./ProductCard";
 
-export function ProductsSection({ products, onOrder }) {
+export function ProductsSection() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-20" id="products">
       <div className="mx-auto mb-12 max-w-3xl text-center">
@@ -16,10 +17,14 @@ export function ProductsSection({ products, onOrder }) {
         </p>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-        {products.map((kopi) => (
-          <ProductCard key={kopi.id} kopi={kopi} onOrder={onOrder} />
+
+        {/* Menggunakan map() untuk menampilkan daftar produk kopi dari menuKopi */}
+        {menuKopi.map((kopi) => (
+          <ProductCard key={kopi.nama} kopi={kopi} />
         ))}
+        
       </div>
     </section>
   );
 }
+

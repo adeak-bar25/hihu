@@ -1,6 +1,6 @@
 export function Button({ text }) {
   return (
-    <button className="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 px-4 rounded-full">
+    <button className="rounded-full bg-amber-400 px-5 py-2 font-semibold text-amber-950 transition-colors hover:bg-amber-500">
       {text}
     </button>
   )
