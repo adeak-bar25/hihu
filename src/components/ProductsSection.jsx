@@ -1,7 +1,11 @@
+import { useState } from "react";
 import { menuKopi } from "../data/kopi";
+import { OrderIndicator } from "./OrderIndicator";
 import { ProductCard } from "./ProductCard";
 
 export function ProductsSection() {
+  const [totalPesanan, setTotalPesanan] = useState(0);
+
   return (
     <section className="mx-auto max-w-6xl px-6 py-20" id="products">
       <div className="mx-auto mb-12 max-w-3xl text-center">
@@ -20,10 +24,11 @@ export function ProductsSection() {
 
         {/* Menggunakan map() untuk menampilkan daftar produk kopi dari menuKopi */}
         {menuKopi.map((kopi) => (
-          <ProductCard key={kopi.nama} kopi={kopi} />
+          <ProductCard key={kopi.nama} kopi={kopi} fungsiPesan={setTotalPesanan}/>
         ))}
         
       </div>
+      <OrderIndicator total={totalPesanan}/>
     </section>
   );
 }
