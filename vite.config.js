@@ -8,7 +8,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: 'index.html',
-        produk: 'produk.html',
+        // produk: 'produk.html',
       },
     },
   },
